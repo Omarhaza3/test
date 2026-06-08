@@ -1,0 +1,31 @@
+EntityKey,EntityName,EntityType,Sector,Governorate,Region,IsSystemConnected
+1,Cairo University Hospital,Hospital,Public,Cairo,Greater Cairo,1
+2,Ain Shams Specialized Hospital,Hospital,Public,Cairo,Greater Cairo,1
+3,El Demerdash Hospital,Hospital,Public,Cairo,Greater Cairo,1
+4,National Cancer Institute Cairo,Hospital,Public,Cairo,Greater Cairo,1
+5,As-Salam International Hospital,Hospital,Private,Cairo,Greater Cairo,0
+6,Dar Al Fouad Hospital,Hospital,Private,Cairo,Greater Cairo,0
+7,Cleopatra Hospital,Hospital,Private,Cairo,Greater Cairo,0
+8,Alexandria Main University Hospital,Hospital,Public,Alexandria,Lower Egypt,1
+9,El Shatby Pediatric Hospital,Hospital,Public,Alexandria,Lower Egypt,1
+10,Alexandria Fever Hospital,Hospital,Public,Alexandria,Lower Egypt,1
+11,Medical Center Alexandria,Hospital,Private,Alexandria,Lower Egypt,0
+12,Embaba Fever Hospital,Hospital,Public,Giza,Greater Cairo,1
+13,Giza General Hospital,Hospital,Public,Giza,Greater Cairo,1
+14,Imbaba Psychiatric Hospital,Hospital,Public,Giza,Greater Cairo,1
+15,Mansoura University Hospital,Hospital,Public,Dakahlia,Lower Egypt,1
+16,Mansoura Specialized Hospital,Hospital,Public,Dakahlia,Lower Egypt,1
+17,Talkha General Hospital,Hospital,Public,Dakahlia,Lower Egypt,1
+18,Zagazig University Hospital,Hospital,Public,Sharqia,Lower Egypt,1
+19,Belbeis General Hospital,Hospital,Public,Sharqia,Lower Egypt,1
+20,10th of Ramadan Hospital,Hospital,Public,Sharqia,Lower Egypt,1
+21,Banha University Hospital,Hospital,Public,Qalyubiya,Lower Egypt,1
+22,Toukh General Hospital,Hospital,Public,Qalyubiya,Lower Egypt,1
+23,Assiut University Hospital,Hospital,Public,Assiut,Upper Egypt,1
+24,South Egypt Cancer Institute,Hospital,Public,Assiut,Upper Egypt,1
+25,Sohag General Hospital,Hospital,Public,Sohag,Upper Egypt,1
+26,Sohag University Hospital,Hospital,Public,Sohag,Upper Egypt,1
+27,Luxor International Hospital,Hospital,Public,Luxor,Upper Egypt,1
+28,Qena General Hospital,Hospital,Public,Qena,Upper Egypt,1
+29,Hurghada International Hospital,Hospital,Private,Red Sea,Upper Egypt,0
+30,Suez Canal University Hospital,Hospital,Public,Suez,Canal Zone,1

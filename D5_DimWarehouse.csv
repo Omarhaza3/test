@@ -1,0 +1,10 @@
+WarehouseKey,WarehouseName,WarehouseType,StorageOwner,Location,Region
+1,UPA Central Medicine Warehouse,Medicine,UPA,Cairo,Greater Cairo
+2,UPA Device & Equipment Warehouse,Device,UPA,Cairo,Greater Cairo
+3,UPA Spare Parts Depot,SparePart,UPA,Cairo,Greater Cairo
+4,UPA Alexandria Branch Warehouse,Medicine,UPA,Alexandria,Lower Egypt
+5,PharmaCo Egypt Storage,Medicine,Supplier,Cairo,Greater Cairo
+6,MediTech Local Depot,Device,Supplier,Alexandria,Lower Egypt
+7,NileTech Parts Storage,SparePart,Supplier,Giza,Greater Cairo
+8,Delta Medical Device Store,Device,Supplier,Cairo,Greater Cairo
+9,Euro Surgical Parts Depot,SparePart,Supplier,Cairo,Greater Cairo

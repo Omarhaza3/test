@@ -1,0 +1,36 @@
+ItemKey,ItemCode,ItemName,ItemType,ActiveConstituent,TherapeuticClass,UOM,StandardUnitPrice
+1,MED001,Amoxicillin 500mg,Medicine,Amoxicillin,Anti-infective,Tablet,18.5
+2,MED002,Metformin 850mg,Medicine,Metformin,Antidiabetic,Tablet,12.0
+3,MED003,Atorvastatin 20mg,Medicine,Atorvastatin,Cardiovascular,Tablet,22.75
+4,MED004,Omeprazole 20mg,Medicine,Omeprazole,Gastrointestinal,Capsule,15.0
+5,MED005,Paracetamol 500mg,Medicine,Paracetamol,Analgesic,Tablet,5.5
+6,MED006,Amlodipine 5mg,Medicine,Amlodipine,Cardiovascular,Tablet,19.0
+7,MED007,Insulin Glargine,Medicine,Insulin Glargine,Antidiabetic,Vial,185.0
+8,MED008,Ceftriaxone 1g IV,Medicine,Ceftriaxone,Anti-infective,Vial,45.0
+9,MED009,Salbutamol Inhaler,Medicine,Salbutamol,Respiratory,Inhaler,38.0
+10,MED010,Warfarin 5mg,Medicine,Warfarin,Anticoagulant,Tablet,14.0
+11,MED011,Furosemide 40mg,Medicine,Furosemide,Cardiovascular,Tablet,8.0
+12,MED012,Dexamethasone 4mg,Medicine,Dexamethasone,Corticosteroid,Vial,28.0
+13,MED013,Ciprofloxacin 500mg,Medicine,Ciprofloxacin,Anti-infective,Tablet,20.0
+14,MED014,Losartan 50mg,Medicine,Losartan,Cardiovascular,Tablet,17.5
+15,MED015,Prednisolone 5mg,Medicine,Prednisolone,Corticosteroid,Tablet,11.0
+16,MED016,Morphine 10mg/ml,Medicine,Morphine,Analgesic,Ampoule,62.0
+17,DEV001,Blood Glucose Monitor,Device,N/A,Diagnostic,Unit,320.0
+18,DEV002,Infusion Pump,Device,N/A,Therapeutic,Unit,2800.0
+19,DEV003,Pulse Oximeter,Device,N/A,Monitoring,Unit,450.0
+20,DEV004,Surgical Gloves (Box),Device,N/A,Consumable,Box,55.0
+21,DEV005,Syringe 5ml (Pack),Device,N/A,Consumable,Pack,12.0
+22,DEV006,ECG Machine,Device,N/A,Diagnostic,Unit,8500.0
+23,DEV007,IV Cannula 18G (Pack),Device,N/A,Consumable,Pack,18.0
+24,DEV008,Wound Dressing Kit,Device,N/A,Consumable,Kit,35.0
+25,DEV009,Suction Machine,Device,N/A,Therapeutic,Unit,950.0
+26,DEV010,Portable Ventilator,Device,N/A,Respiratory,Unit,18500.0
+27,DEV011,Ultrasound Probe,Device,N/A,Diagnostic,Unit,4200.0
+28,SPR001,Autoclave Heating Element,SparePart,N/A,Sterilization,Unit,750.0
+29,SPR002,Ventilator Flow Sensor,SparePart,N/A,Respiratory,Unit,1200.0
+30,SPR003,X-Ray Tube Assembly,SparePart,N/A,Radiology,Unit,9500.0
+31,SPR004,Centrifuge Rotor,SparePart,N/A,Laboratory,Unit,1800.0
+32,SPR005,Defibrillator Battery,SparePart,N/A,Cardiac,Unit,420.0
+33,SPR006,Dialysis Machine Filter,SparePart,N/A,Nephrology,Unit,380.0
+34,SPR007,MRI Coil Assembly,SparePart,N/A,Radiology,Unit,12000.0
+35,SPR008,Anesthesia Machine Valve,SparePart,N/A,Anesthesia,Unit,680.0

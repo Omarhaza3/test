@@ -1,0 +1,13 @@
+SupplierKey,SupplierName,Country,SupplierType,ItemCategory,IsLocalManufacturer
+1,PharmaCo Egypt,Egypt,Local Manufacturer,Medicine,1
+2,MediTech International,Germany,International,Device,0
+3,EgyptMed Supplies,Egypt,Local Distributor,Medicine,1
+4,Gulf Medical Trading,UAE,International,Device,0
+5,Cairo Pharma Group,Egypt,Local Manufacturer,Medicine,1
+6,BioMed Europe,France,International,Medicine,0
+7,NileTech Spare Parts,Egypt,Local Manufacturer,SparePart,1
+8,Global Med Devices,USA,International,Device,0
+9,Delta Medical Egypt,Egypt,Local Distributor,Device,1
+10,Arabian Medical Supplies,Saudi Arabia,International,Medicine,0
+11,Euro Surgical,Italy,International,SparePart,0
+12,Alex Pharma Industries,Egypt,Local Manufacturer,Medicine,1

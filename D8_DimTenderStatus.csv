@@ -1,0 +1,7 @@
+TenderStatusKey,StatusName,StatusCategory
+1,Open,Active
+2,Awarded,Active
+3,Active,Active
+4,Expired,Closed
+5,Cancelled,Closed
+6,Under Review,Active

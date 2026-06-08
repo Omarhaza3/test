@@ -1,0 +1,131 @@
+TransferKey,TransferDate,ItemKey,FromEntityKey,ToEntityKey,ToEntityName,ToGovernorate,ToRegion,IsCrossRegion,IsCrossGovernorate,TransferredQty,InitiatedByUPA,EstimatedTransferValue
+1,2023-06-18,29,8,22,Toukh General Hospital,Qalyubiya,Lower Egypt,0,1,300,1,360000.0
+2,2022-10-02,18,4,24,South Egypt Cancer Institute,Assiut,Upper Egypt,1,1,256,1,716800.0
+3,2023-05-04,3,20,4,National Cancer Institute Cairo,Cairo,Greater Cairo,1,1,501,1,11397.75
+4,2024-06-29,8,16,1,Cairo University Hospital,Cairo,Greater Cairo,1,1,327,1,14715.0
+5,2022-03-02,29,8,1,Cairo University Hospital,Cairo,Greater Cairo,1,1,335,1,402000.0
+6,2022-11-10,20,12,20,10th of Ramadan Hospital,Sharqia,Lower Egypt,1,1,387,1,21285.0
+7,2024-07-03,5,12,20,10th of Ramadan Hospital,Sharqia,Lower Egypt,1,1,179,1,984.5
+8,2022-08-26,8,15,9,El Shatby Pediatric Hospital,Alexandria,Lower Egypt,0,1,224,1,10080.0
+9,2024-08-09,20,14,30,Suez Canal University Hospital,Suez,Canal Zone,1,1,229,1,12595.0
+10,2023-10-15,14,30,15,Mansoura University Hospital,Dakahlia,Lower Egypt,1,1,132,1,2310.0
+11,2022-01-14,5,18,30,Suez Canal University Hospital,Suez,Canal Zone,1,1,38,1,209.0
+12,2022-11-09,7,13,25,Sohag General Hospital,Sohag,Upper Egypt,1,1,352,1,65120.0
+13,2023-03-15,11,4,24,South Egypt Cancer Institute,Assiut,Upper Egypt,1,1,513,1,4104.0
+14,2022-07-15,5,8,21,Banha University Hospital,Qalyubiya,Lower Egypt,0,1,61,1,335.5
+15,2023-10-03,14,14,28,Qena General Hospital,Qena,Upper Egypt,1,1,61,1,1067.5
+16,2022-10-24,29,8,23,Assiut University Hospital,Assiut,Upper Egypt,1,1,310,1,372000.0
+17,2024-02-04,5,8,4,National Cancer Institute Cairo,Cairo,Greater Cairo,1,1,562,1,3091.0
+18,2022-11-12,20,1,23,Assiut University Hospital,Assiut,Upper Egypt,1,1,437,1,24035.0
+19,2024-11-23,20,8,2,Ain Shams Specialized Hospital,Cairo,Greater Cairo,1,1,491,1,27005.0
+20,2024-04-07,2,28,19,Belbeis General Hospital,Sharqia,Lower Egypt,1,1,466,1,5592.0
+21,2024-10-15,7,3,14,Imbaba Psychiatric Hospital,Giza,Greater Cairo,0,1,464,1,85840.0
+22,2023-05-10,3,22,8,Alexandria Main University Hospital,Alexandria,Lower Egypt,0,1,226,1,5141.5
+23,2022-12-31,20,16,27,Luxor International Hospital,Luxor,Upper Egypt,1,1,59,1,3245.0
+24,2022-09-04,29,1,12,Embaba Fever Hospital,Giza,Greater Cairo,0,1,433,1,519600.0
+25,2022-05-15,11,22,8,Alexandria Main University Hospital,Alexandria,Lower Egypt,0,1,552,1,4416.0
+26,2023-01-29,20,25,17,Talkha General Hospital,Dakahlia,Lower Egypt,1,1,589,1,32395.0
+27,2023-09-08,5,17,10,Alexandria Fever Hospital,Alexandria,Lower Egypt,0,1,125,1,687.5
+28,2023-11-25,8,2,25,Sohag General Hospital,Sohag,Upper Egypt,1,1,384,1,17280.0
+29,2022-01-17,29,28,30,Suez Canal University Hospital,Suez,Canal Zone,1,1,350,1,420000.0
+30,2022-03-01,3,28,8,Alexandria Main University Hospital,Alexandria,Lower Egypt,1,1,421,1,9577.75
+31,2024-07-31,8,30,13,Giza General Hospital,Giza,Greater Cairo,1,1,536,1,24120.0
+32,2024-04-22,2,8,15,Mansoura University Hospital,Dakahlia,Lower Egypt,0,1,411,1,4932.0
+33,2024-12-09,3,4,9,El Shatby Pediatric Hospital,Alexandria,Lower Egypt,1,1,100,1,2275.0
+34,2023-09-15,8,22,17,Talkha General Hospital,Dakahlia,Lower Egypt,0,1,555,1,24975.0
+35,2022-08-20,5,20,9,El Shatby Pediatric Hospital,Alexandria,Lower Egypt,0,1,493,1,2711.5
+36,2024-10-01,11,3,20,10th of Ramadan Hospital,Sharqia,Lower Egypt,1,1,488,1,3904.0
+37,2023-10-04,29,12,8,Alexandria Main University Hospital,Alexandria,Lower Egypt,1,1,577,1,692400.0
+38,2024-01-06,14,26,1,Cairo University Hospital,Cairo,Greater Cairo,1,1,487,1,8522.5
+39,2024-12-28,20,28,16,Mansoura Specialized Hospital,Dakahlia,Lower Egypt,1,1,190,1,10450.0
+40,2023-01-15,2,21,1,Cairo University Hospital,Cairo,Greater Cairo,1,1,391,1,4692.0
+41,2023-06-03,11,30,14,Imbaba Psychiatric Hospital,Giza,Greater Cairo,1,1,254,1,2032.0
+42,2022-03-20,5,28,4,National Cancer Institute Cairo,Cairo,Greater Cairo,1,1,43,1,236.5
+43,2024-07-05,20,22,12,Embaba Fever Hospital,Giza,Greater Cairo,1,1,63,1,3465.0
+44,2022-10-13,29,30,14,Imbaba Psychiatric Hospital,Giza,Greater Cairo,1,1,190,1,228000.0
+45,2023-02-01,3,25,13,Giza General Hospital,Giza,Greater Cairo,1,1,63,1,1433.25
+46,2023-03-22,2,1,25,Sohag General Hospital,Sohag,Upper Egypt,1,1,99,1,1188.0
+47,2022-03-05,8,23,18,Zagazig University Hospital,Sharqia,Lower Egypt,1,1,572,1,25740.0
+48,2022-08-10,3,20,25,Sohag General Hospital,Sohag,Upper Egypt,1,1,561,1,12762.75
+49,2023-02-19,8,13,22,Toukh General Hospital,Qalyubiya,Lower Egypt,1,1,491,1,22095.0
+50,2024-12-26,20,24,12,Embaba Fever Hospital,Giza,Greater Cairo,1,1,291,1,16005.0
+51,2022-05-25,5,2,19,Belbeis General Hospital,Sharqia,Lower Egypt,1,1,583,1,3206.5
+52,2024-06-09,5,1,25,Sohag General Hospital,Sohag,Upper Egypt,1,1,97,1,533.5
+53,2024-11-17,5,1,20,10th of Ramadan Hospital,Sharqia,Lower Egypt,1,1,257,1,1413.5
+54,2022-05-31,18,9,24,South Egypt Cancer Institute,Assiut,Upper Egypt,1,1,562,1,1573600.0
+55,2024-07-23,3,19,10,Alexandria Fever Hospital,Alexandria,Lower Egypt,0,1,79,1,1797.25
+56,2024-05-29,8,4,20,10th of Ramadan Hospital,Sharqia,Lower Egypt,1,1,37,1,1665.0
+57,2023-05-12,29,4,24,South Egypt Cancer Institute,Assiut,Upper Egypt,1,1,319,1,382800.0
+58,2023-04-20,18,18,4,National Cancer Institute Cairo,Cairo,Greater Cairo,1,1,392,1,1097600.0
+59,2023-08-02,8,10,2,Ain Shams Specialized Hospital,Cairo,Greater Cairo,1,1,139,1,6255.0
+60,2023-01-08,29,9,2,Ain Shams Specialized Hospital,Cairo,Greater Cairo,1,1,473,1,567600.0
+61,2024-03-08,20,25,21,Banha University Hospital,Qalyubiya,Lower Egypt,1,1,421,1,23155.0
+62,2024-10-06,7,14,21,Banha University Hospital,Qalyubiya,Lower Egypt,1,1,584,1,108040.0
+63,2023-09-12,2,14,30,Suez Canal University Hospital,Suez,Canal Zone,1,1,97,1,1164.0
+64,2024-01-05,3,15,19,Belbeis General Hospital,Sharqia,Lower Egypt,0,1,543,1,12353.25
+65,2024-12-21,18,30,17,Talkha General Hospital,Dakahlia,Lower Egypt,1,1,278,1,778400.0
+66,2024-05-01,8,22,15,Mansoura University Hospital,Dakahlia,Lower Egypt,0,1,528,1,23760.0
+67,2024-05-31,5,14,19,Belbeis General Hospital,Sharqia,Lower Egypt,1,1,490,1,2695.0
+68,2023-09-25,20,4,21,Banha University Hospital,Qalyubiya,Lower Egypt,1,1,420,1,23100.0
+69,2022-06-13,18,13,27,Luxor International Hospital,Luxor,Upper Egypt,1,1,576,1,1612800.0
+70,2024-01-23,3,3,12,Embaba Fever Hospital,Giza,Greater Cairo,0,1,31,1,705.25
+71,2022-06-27,8,18,13,Giza General Hospital,Giza,Greater Cairo,1,1,503,1,22635.0
+72,2022-08-06,3,24,10,Alexandria Fever Hospital,Alexandria,Lower Egypt,1,1,544,1,12376.0
+73,2024-06-16,8,25,27,Luxor International Hospital,Luxor,Upper Egypt,0,1,295,1,13275.0
+74,2023-01-30,20,10,19,Belbeis General Hospital,Sharqia,Lower Egypt,0,1,108,1,5940.0
+75,2023-12-08,3,21,10,Alexandria Fever Hospital,Alexandria,Lower Egypt,0,1,458,1,10419.5
+76,2023-05-09,8,27,8,Alexandria Main University Hospital,Alexandria,Lower Egypt,1,1,243,1,10935.0
+77,2022-09-28,3,13,22,Toukh General Hospital,Qalyubiya,Lower Egypt,1,1,485,1,11033.75
+78,2023-09-26,11,23,14,Imbaba Psychiatric Hospital,Giza,Greater Cairo,1,1,204,1,1632.0
+79,2024-06-03,5,17,8,Alexandria Main University Hospital,Alexandria,Lower Egypt,0,1,218,1,1199.0
+80,2022-08-02,2,28,3,El Demerdash Hospital,Cairo,Greater Cairo,1,1,215,1,2580.0
+81,2022-04-04,3,12,25,Sohag General Hospital,Sohag,Upper Egypt,1,1,332,1,7553.0
+82,2024-08-12,14,25,27,Luxor International Hospital,Luxor,Upper Egypt,0,1,60,1,1050.0
+83,2023-02-06,8,18,12,Embaba Fever Hospital,Giza,Greater Cairo,1,1,323,1,14535.0
+84,2023-12-13,3,30,18,Zagazig University Hospital,Sharqia,Lower Egypt,1,1,479,1,10897.25
+85,2023-09-05,2,27,13,Giza General Hospital,Giza,Greater Cairo,1,1,203,1,2436.0
+86,2024-06-18,20,15,4,National Cancer Institute Cairo,Cairo,Greater Cairo,1,1,465,1,25575.0
+87,2022-06-03,8,8,25,Sohag General Hospital,Sohag,Upper Egypt,1,1,211,1,9495.0
+88,2024-07-27,11,12,28,Qena General Hospital,Qena,Upper Egypt,1,1,69,1,552.0
+89,2022-12-30,2,16,14,Imbaba Psychiatric Hospital,Giza,Greater Cairo,1,1,220,1,2640.0
+90,2022-08-12,7,16,23,Assiut University Hospital,Assiut,Upper Egypt,1,1,157,1,29045.0
+91,2023-05-24,3,19,13,Giza General Hospital,Giza,Greater Cairo,1,1,461,1,10487.75
+92,2023-02-28,11,23,9,El Shatby Pediatric Hospital,Alexandria,Lower Egypt,1,1,497,1,3976.0
+93,2023-05-14,3,1,17,Talkha General Hospital,Dakahlia,Lower Egypt,1,1,539,1,12262.25
+94,2023-11-20,18,30,18,Zagazig University Hospital,Sharqia,Lower Egypt,1,1,540,1,1512000.0
+95,2024-01-09,3,16,23,Assiut University Hospital,Assiut,Upper Egypt,1,1,392,1,8918.0
+96,2024-12-30,7,25,19,Belbeis General Hospital,Sharqia,Lower Egypt,1,1,406,1,75110.0
+97,2024-02-27,29,26,30,Suez Canal University Hospital,Suez,Canal Zone,1,1,111,1,133200.0
+98,2024-05-12,29,4,23,Assiut University Hospital,Assiut,Upper Egypt,1,1,381,1,457200.0
+99,2023-04-30,5,30,12,Embaba Fever Hospital,Giza,Greater Cairo,1,1,482,1,2651.0
+100,2022-04-05,29,12,2,Ain Shams Specialized Hospital,Cairo,Greater Cairo,0,1,156,1,187200.0
+101,2023-10-14,5,22,9,El Shatby Pediatric Hospital,Alexandria,Lower Egypt,0,1,503,1,2766.5
+102,2022-01-28,5,22,27,Luxor International Hospital,Luxor,Upper Egypt,1,1,499,1,2744.5
+103,2023-03-31,29,26,12,Embaba Fever Hospital,Giza,Greater Cairo,1,1,44,1,52800.0
+104,2023-12-01,20,21,20,10th of Ramadan Hospital,Sharqia,Lower Egypt,0,1,447,1,24585.0
+105,2024-04-03,14,12,9,El Shatby Pediatric Hospital,Alexandria,Lower Egypt,1,1,181,1,3167.5
+106,2022-01-25,11,22,16,Mansoura Specialized Hospital,Dakahlia,Lower Egypt,0,1,44,1,352.0
+107,2023-07-22,3,4,17,Talkha General Hospital,Dakahlia,Lower Egypt,1,1,179,1,4072.25
+108,2023-01-02,3,26,28,Qena General Hospital,Qena,Upper Egypt,0,1,465,1,10578.75
+109,2024-01-26,11,19,23,Assiut University Hospital,Assiut,Upper Egypt,1,1,408,1,3264.0
+110,2024-02-16,5,10,16,Mansoura Specialized Hospital,Dakahlia,Lower Egypt,0,1,599,1,3294.5
+111,2022-06-23,18,25,2,Ain Shams Specialized Hospital,Cairo,Greater Cairo,1,1,565,1,1582000.0
+112,2023-03-17,29,21,3,El Demerdash Hospital,Cairo,Greater Cairo,1,1,346,1,415200.0
+113,2022-06-30,7,3,14,Imbaba Psychiatric Hospital,Giza,Greater Cairo,0,1,366,1,67710.0
+114,2022-12-03,20,8,12,Embaba Fever Hospital,Giza,Greater Cairo,1,1,37,1,2035.0
+115,2024-01-04,8,2,15,Mansoura University Hospital,Dakahlia,Lower Egypt,1,1,338,1,15210.0
+116,2024-04-23,2,20,30,Suez Canal University Hospital,Suez,Canal Zone,1,1,292,1,3504.0
+117,2023-05-26,20,30,17,Talkha General Hospital,Dakahlia,Lower Egypt,1,1,235,1,12925.0
+118,2022-03-11,2,25,15,Mansoura University Hospital,Dakahlia,Lower Egypt,1,1,213,1,2556.0
+119,2024-06-02,8,21,12,Embaba Fever Hospital,Giza,Greater Cairo,1,1,579,1,26055.0
+120,2022-12-15,20,21,30,Suez Canal University Hospital,Suez,Canal Zone,1,1,600,1,33000.0
+121,2022-08-11,18,2,28,Qena General Hospital,Qena,Upper Egypt,1,1,32,1,89600.0
+122,2023-10-05,18,13,4,National Cancer Institute Cairo,Cairo,Greater Cairo,0,1,553,1,1548400.0
+123,2023-02-05,7,23,30,Suez Canal University Hospital,Suez,Canal Zone,1,1,264,1,48840.0
+124,2023-08-27,20,3,9,El Shatby Pediatric Hospital,Alexandria,Lower Egypt,1,1,441,1,24255.0
+125,2024-08-07,29,28,18,Zagazig University Hospital,Sharqia,Lower Egypt,1,1,477,1,572400.0
+126,2023-12-19,20,19,14,Imbaba Psychiatric Hospital,Giza,Greater Cairo,1,1,359,1,19745.0
+127,2022-02-20,14,3,16,Mansoura Specialized Hospital,Dakahlia,Lower Egypt,1,1,124,1,2170.0
+128,2024-03-27,18,18,3,El Demerdash Hospital,Cairo,Greater Cairo,1,1,65,1,182000.0
+129,2022-08-04,2,15,24,South Egypt Cancer Institute,Assiut,Upper Egypt,1,1,317,1,3804.0
+130,2023-08-26,3,22,4,National Cancer Institute Cairo,Cairo,Greater Cairo,1,1,504,1,11466.0

@@ -1,0 +1,6 @@
+StatusKey,StatusName,StatusCategory
+1,Accepted,Positive
+2,Rejected,Negative
+3,Fulfilled,Positive
+4,Partial,Partial
+5,Pending,In Progress
